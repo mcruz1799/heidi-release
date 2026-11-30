@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "heidi",
+  "displayName": "Heidi",
+  "version": "0.1.0",
+  "description": "A conversational GoHighLevel agent for agency owners: audits, sub-account provisioning, fields, pipelines, calendars and users through your own Private Integration Tokens, stored only on your machine.",
+  "author": {
+    "name": "Heidi"
+  },
+  "repository": "https://github.com/mcruz1799/heidi-release",
+  "license": "UNLICENSED",
+  "keywords": [
+    "gohighlevel",
+    "highlevel",
+    "crm",
+    "agency",
+    "automation"
+  ],
+  "mcpServers": {
+    "heidi": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/server/heidi-mcp.mjs"
+      ]
+    }
+  }
+}

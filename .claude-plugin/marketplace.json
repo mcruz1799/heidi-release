@@ -1,0 +1,12 @@
+{
+  "name": "heidi",
+  "description": "Heidi, the GoHighLevel agent for agency owners.",
+  "owner": { "name": "Heidi" },
+  "plugins": [
+    {
+      "name": "heidi",
+      "source": "./plugin",
+      "description": "Conversational GoHighLevel agent: audits, provisioning, fields, pipelines, calendars, users."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Read|Bash|Grep|Glob|Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/guard-credentials.mjs\""
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__.*heidi.*__heidi_.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/guard-writes.mjs\""
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__.*__(javascript_tool|browser_batch)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/guard-inpage.mjs\""
+          }
+        ]
+      }
+    ]
+  }
+}
